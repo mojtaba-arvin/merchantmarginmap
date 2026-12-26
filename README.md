@@ -1,18 +1,35 @@
-# GitHub Repository Bootstrap
+# MerchantMarginMap
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+A multi-channel merchant pricing and financial decision workspace for understanding product and channel economics, costs, fees, margins, competition, inventory, and cash-flow constraints through explainable scenarios.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+MerchantMarginMap is an exploratory concept for small and multi-channel merchants. It aims to connect commercial and financial context that is often split across marketplaces, social-commerce channels, point-of-sale systems, accounting records, inventory tools, and payout statements. The intended role is decision support: help a merchant understand where contribution is generated, when replacement costs change the price floor, and how inventory or settlement timing affects liquidity.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+**Status: DEFER.** This documentation records the product concept and research; it does not authorize implementation, launch, live merchant-data processing, autonomous repricing, or financial actions. No customer, pilot, channel integration, data agreement, legal approval, or measured commercial outcome is established.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+The initial discovery hypothesis is a human-reviewed comparison of product-level profitability across two sales channels for one merchant and one product family, using merchant-authorized records. Broader price optimization, elasticity, inventory planning, and cash-flow analysis remain conditional on representative data and direct validation.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Unit economics and pricing semantics](docs/product/unit-economics-and-pricing.md)
+- [Data readiness and access requirements](docs/product/data-readiness.md)
+- [Research and reusable references](docs/product/research-landscape.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Product documentation index](docs/product/README.md)
+- [Project positioning and GitHub metadata](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering, security, and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No API, schema, package, service, runtime, provider, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions, not MerchantMarginMap product functionality.
 
 ## Why this exists
 
@@ -47,18 +64,18 @@ This makes recovery independent of an individual agent's memory. A replacement a
 
 ## Product scope
 
-See [project positioning and repository metadata](docs/project-positioning.md) for the product problem, intended audience, evidence-based category positioning, and recommended GitHub About metadata.
+The documented concept is merchant-facing decision support for product- and channel-level economics, pricing scenarios, replacement-cost awareness, inventory context, and near-term liquidity. It is not an accounting system of record, marketplace, payment processor, lender, or autonomous price-execution service.
 
-The product is a **repository template with safe maintenance and repository-native agent recovery**, not a repository fleet manager or autonomous agent runtime.
+- Bring together merchant-authorized SKU/channel sales, landed cost, channel fees, discounts, returns, inventory, competitor observations, tax/FX references, and payout timing where available and lawful.
+- Distinguish gross order value, net sales, contribution, inventory valuation, replacement cost, settlement, and cash received.
+- Identify products or channels whose sales may not translate into sufficient contribution after the relevant costs.
+- Compare transparent price and margin scenarios against explicit merchant constraints and cost assumptions.
+- Relate replenishment needs to stock, supplier timing, expected payouts, refunds, and available cash.
+- Explain source coverage, missing values, assumptions, uncertainty, and the reason a scenario is shown.
+- Keep the merchant in control. No price, discount, promotion, stock, purchase, payment, lending, or credit action is authorized by this concept.
 
-- Each destination repository remains independent and does not need this repository or the Gateway at runtime.
-- Shared updates are limited to explicitly `bootstrap-managed` paths.
-- Project-owned and owner-managed files/settings are preserved.
-- Shared changes are pinned, reviewed in a destination pull request, and validated by that destination's own CI.
-- Agent recovery requires no external database, hosted state server, fleet dashboard, or external queue. GitHub Issues and Actions provide the repository-local state and serialized writer path.
-- A configured Gateway may optionally handle privileged cross-repository operations; it is not the writer or storage layer for the Pending Work snapshot.
+The current data-readiness assessment is conditional only for a narrow, human-reviewed workflow using authorized first-party merchant data. Public datasets are limited comparators; they do not establish the merchant's true margins, local costs, tax treatment, cash conversion, or price response.
 
-See [the accepted template maintenance architecture](docs/architecture/template-maintenance.md), [existing-repository adoption architecture](docs/architecture/bootstrap-adoption-architecture.md), [adoption program #149](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/149), and [template maintenance issue #19](https://github.com/mojtaba-arvin/github-repository-bootstrap/issues/19).
 
 ## Create a new repository
 
