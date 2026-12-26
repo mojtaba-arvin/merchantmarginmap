@@ -34,4 +34,4 @@ The following remain unverified:
 - Competitor similarity and audience comprehension.
 - Whether the name could imply price execution, financial advice, or a regulated service.
 
-No domain, package, social handle, trademark, or external identifier is claimed as available or reserved. MerchantMarginMap remains provisional.
+No domain, package, social handle, trademark, or external identifier is claimed as available or reserved. No logo, color palette, typography, or visual identity has been approved. MerchantMarginMap remains provisional.

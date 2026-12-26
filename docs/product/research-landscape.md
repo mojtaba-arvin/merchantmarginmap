@@ -2,7 +2,7 @@
 
 ## Research status
 
-The existing research reviewed public datasets, official marketplace documentation, and more than a dozen open-source or methodology candidates. The summary below preserves the most relevant findings and their limitations. It is a research map, not a procurement recommendation, architecture choice, or approval to adopt code.
+The existing research reviewed public datasets, official marketplace documentation, and a dozen named open-source or methodology candidates plus additional screening-only leads. The summary below preserves the most relevant findings and their limitations. It is a research map, not a procurement recommendation, architecture choice, or approval to adopt code.
 
 Before reuse, recheck the exact source commit, release artifact, license, dependencies, security advisories, maintenance status, and commercial distribution obligations.
 

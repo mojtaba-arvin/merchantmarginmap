@@ -46,7 +46,7 @@ These are research observations, not live integrations or granted permissions. R
 
 Any competitor observation must record source, capture time, source URL/account where permitted, exact product/variant match, pack size, condition, delivery geography, tax inclusion, seller reliability, and match confidence. Otherwise label the comparison approximate or suppress it. Expire stale observations.
 
-Do not coordinate prices, exchange non-public future pricing intentions, or optimize toward a competitor's confidential future price.
+Do not coordinate prices, exchange non-public future pricing intentions, or optimize toward a competitor's confidential future price. Obtain competition-law review for any market-intelligence workflow.
 
 ## Legal, privacy, and operational gates
 
